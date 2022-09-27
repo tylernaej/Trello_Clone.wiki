@@ -5,9 +5,9 @@
 ### Sign-Up
 
 * As an unregistered user, I want to be able to sign-up for the site via a form.
-> In the nav bar, there will be a sign-up button that will take me to the sign-up form.
-> On the sign-up form page, I will be able to fill in my details. If I am missing or submit invalid info, the site will prompt me to submit or fix it. 
-> After successfully signing up, I will be logged in.
+* > In the nav bar, there will be a sign-up button that will take me to the sign-up form.
+* > On the sign-up form page, I will be able to fill in my details. If I am missing or submit invalid info, the site will prompt me to submit or fix it. 
+* > After successfully signing up, I will be logged in.
 
 ### Log-In
 
