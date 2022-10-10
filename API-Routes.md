@@ -1,9 +1,9 @@
+```js
+
 ## Auth -
 
-/api/auth/login.
-
+/api/auth/login
 /api/auth/logout
-
 /api/auth/signup
 
 ## Workspaces -
@@ -36,4 +36,6 @@ DELETE/api/workspaces/:id
 ## Users - 
 /api/users/
 /api/users/:id
+
+```
 
