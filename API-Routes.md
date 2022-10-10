@@ -1,6 +1,6 @@
 ## Auth -
 
-/api/auth/login
+/api/auth/login.
 
 /api/auth/logout
 
