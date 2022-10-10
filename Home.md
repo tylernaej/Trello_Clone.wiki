@@ -1,5 +1,11 @@
 Welcome to the wiki for [Stratify](https://trello-tyler.herokuapp.com/), a [Trello](https://trello.com/) clone.
 
+## Wiki Links
+- [API routes](https://github.com/tylernaej/YelpClone/wiki/API-routes)
+- [Database Schema](https://github.com/tylernaej/YelpClone/wiki/Database-Schema)
+- [Features List](https://github.com/tylernaej/YelpClone/wiki/Features-List)
+- [Redux State Shape](https://github.com/tylernaej/YelpClone/wiki/Redux-State-Shape)
+- [User Stories](https://github.com/tylernaej/YelpClone/wiki/User-Stories)
 
 ## Technologies
 
