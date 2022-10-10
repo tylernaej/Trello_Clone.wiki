@@ -1,4 +1,4 @@
-Welcome to the Trello_Clone wiki! It's yet to be named!
+Welcome to the wiki for [Stratify](https://trello-tyler.herokuapp.com/), a Trello clone.
 
 
 ## Technologies
