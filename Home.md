@@ -6,6 +6,7 @@ Welcome to the wiki for [Stratify](https://trello-tyler.herokuapp.com/), a [Trel
 - [Features List](https://github.com/tylernaej/Trello_Clone/wiki/Features-List)
 - [Redux State Shape](https://github.com/tylernaej/Trello_Clone/wiki/Redux-State-Shape)
 - [User Stories](https://github.com/tylernaej/Trello_Clone/wiki/User-Stories)
+- [Wireframes](https://github.com/tylernaej/Trello_Clone/wiki/Wireframes)
 
 ## Technologies
 
