@@ -16,3 +16,35 @@ Welcome to the Trello_Clone wiki! It's yet to be named!
 
 ### Hosting
 - ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)
+
+
+
+
+## Run Locally
+- Clone the repository
+- cd into the project directory and run ``pipenv install`` 
+- Create a ``.env`` file in the root of the project and add the following variables
+```
+SECRET_KEY=<<SECRET_KEY>>
+DATABASE_URL=sqlite:///dev.db
+```
+- Create another ``.env`` file in the root of the react-app directory and add the following variables
+```
+REACT_APP_BASE_URL=http://localhost:5000
+```
+- You will need two terminals to run this locally.
+- The first terminal will be used for the backend server, run ``pipenv shell``
+- Then run the following commands in the terminal
+```
+flask db upgrade
+flask seed all
+```
+- The second terminal will be used for the frontend server. cd into the react-app directory and run the following commands
+```
+npm install
+```
+- Finally run the following command in the second terminal while still in the react-app directory
+```
+npm start
+```
+
