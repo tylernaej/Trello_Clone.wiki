@@ -3,10 +3,13 @@
 state: { user: { email, id, username }}
 
 state: { workspaces: 
-{ workspace1: 
-{ description, id, isArchived, name, workspacetype, 
-users: [ user1: { email, id, username }], 
-boards: [ board1: { backgroundColor, id, isArchived, title, visibility, workspaceId}]}
+           { workspace1: 
+               { description, id, isArchived, name, workspacetype, 
+                   users: [ user1: { email, id, username }], 
+                   boards: [ board1: { backgroundColor, id, isArchived, title, visibility, workspaceId}]
+               }
+           }
+       }
 
 
-```js
+```
