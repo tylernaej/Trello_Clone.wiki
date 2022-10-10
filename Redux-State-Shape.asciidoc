@@ -31,5 +31,55 @@ state: {
        }
    }
 
+state: { 
+     activeWorkspace: {
+          workspace: {
+               description, 
+               id, 
+               isArchived, 
+               name, 
+               workspacetype, 
+               users: [ 
+                   user1: { 
+                       email, 
+                       id, 
+                       username 
+                   }
+               ], 
+               boards: [ 
+                   board1: { 
+                       backgroundColor, 
+                       id, 
+                       isArchived, 
+                       title, 
+                       visibility, 
+                       workspaceId
+                       lists: [
+                           list1: {
+                               boardId,
+                               id,
+                               isArchived,
+                               title,
+                               cards: [
+                                   card1: {
+                                       coverColor,
+                                       description,
+                                       id,
+                                       dueDate,
+                                       id,
+                                       isArchived,
+                                       listId,
+                                       startDate, 
+                                       title
+                                   }
+                               ]
+                           }
+                       ]
+                   }
+               ]
+           }
+       }
+   }
+
 
 ```
